@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #240b36;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.main-title {
+    font-family: 'MedievalSharp', cursive;
+    color: #bc13fe;
+    font-size: 3rem;
+    margin: 0 0 10px 0;
+}
+
+.subtitle {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin: 0 0 5px 0;
+}
+
+.promo-text {
+    color: #9d50bb;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.tf2-image {
+    width: 380px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 1px solid #5a1e99;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card {
+    background-color: #3d1466;
+    padding: 40px;
+    border-radius: 25px;
+    width: 420px;
+    border: 1px solid #5a1e99;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card h2 {
+    margin: 0 0 30px 0;
+    font-size: 1.6rem;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    color: #d1d1d1;
+}
+
+.input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-container i {
+    position: absolute;
+    left: 15px;
+    color: #bc13fe;
+}
+
+.input-container input {
+    width: 100%;
+    background-color: #240b36;
+    border: 1px solid #5a1e99;
+    border-radius: 10px;
+    padding: 12px 12px 12px 45px;
+    color: white;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #8e2de2, #f000ff);
+    color: white;
+    font-size: 1.2rem;
+    font-family: 'MedievalSharp', cursive;
+    cursor: pointer;
+}
+
+.footer {
+    margin-top: 80px;
+    border-top: 1px solid #5a1e99;
+    padding-top: 40px;
+    text-align: center;
+}
+
+.footer-contacts {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    color: #bc13fe;
+}
+
+.footer-social a {
+    color: #00d2ff;
+    text-decoration: none;
+}
+
+.copyright {
+    color: #777;
+    font-size: 0.8rem;
+    margin-top: 20px;
+}
